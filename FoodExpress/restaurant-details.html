@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Details | FoodExpress</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html"><span class="logo-mark">F</span> FoodExpress</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <nav class="nav-links"><a href="index.html">Home</a><a class="active" href="restaurants.html">Restaurants</a><a href="cart.html">Cart <span class="cart-pill" id="cartCount">0</span></a></nav>
+  </header>
+  <main class="container page-main">
+    <a class="back-link" href="restaurants.html">← Back to restaurants</a>
+    <section id="restaurantDetails"><div class="loading">Loading restaurant...</div></section>
+    <section class="menu-section"><div class="section-heading"><div><span class="eyebrow">MADE FRESH</span><h2>Our menu</h2></div></div><div id="menuFilters" class="filter-buttons menu-filters"></div><div id="restaurantMenu" class="food-grid"></div></section>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">FoodExpress</a><p>© <span id="year"></span> FoodExpress.</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/restaurant-details.js"></script>
+</body>
+</html>

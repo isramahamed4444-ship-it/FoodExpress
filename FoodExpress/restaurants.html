@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Restaurants | FoodExpress</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html"><span class="logo-mark">F</span> FoodExpress</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <nav class="nav-links"><a href="index.html">Home</a><a class="active" href="restaurants.html">Restaurants</a><a href="cart.html">Cart <span class="cart-pill" id="cartCount">0</span></a></nav>
+  </header>
+  <main class="container page-main">
+    <div class="page-heading"><span class="eyebrow">MADE FOR YOUR CRAVINGS</span><h1>Explore restaurants</h1><p>Discover the best food around you.</p></div>
+    <div class="search-wrap"><span>⌕</span><input id="restaurantSearch" type="search" placeholder="Search restaurants, food or location..." aria-label="Search restaurants"></div>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="All">All restaurants</button>
+      <button class="filter-btn" data-category="Traditional">Traditional</button>
+      <button class="filter-btn" data-category="Cafe">Cafe</button>
+      <button class="filter-btn" data-category="Restaurant">Restaurant</button>
+    </div>
+    <div class="results-row"><p id="restaurantCount">Loading restaurants...</p></div>
+    <div id="noResults" class="empty-state" style="display:none"><div>🔎</div><h3>No restaurants found</h3><p>Try another search or choose a different category.</p></div>
+    <div id="restaurantGrid" class="restaurant-grid"></div>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">FoodExpress</a><p>© <span id="year"></span> FoodExpress.</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/restaurants.js"></script>
+</body>
+</html>
